@@ -1,0 +1,6 @@
+{
+  "name": "Glazora",
+  "description": "Liquid glass home screen widgets gallery and customisation studio by Prince Developz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

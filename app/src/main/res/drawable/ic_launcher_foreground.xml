@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Back tilted glass tile -->
+    <path
+        android:pathData="M34,36 L68,28 C72.4,27 76.8,29.8 77.8,34.2 L82,58 C83,62.4 80.2,66.8 75.8,67.8 L41.8,75.8 C37.4,76.8 33,74 32,69.6 L27.8,45.8 C26.8,41.4 29.6,37 34,36 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="28"
+                android:startY="30"
+                android:endX="82"
+                android:endY="74"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#CC38BDF8" />
+                <item android:offset="1.0" android:color="#996366F1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Front frosted glass tile -->
+    <path
+        android:pathData="M36,34 L72,34 C76.4,34 80,37.6 80,42 L80,66 C80,70.4 76.4,74 72,74 L36,74 C31.6,74 28,70.4 28,66 L28,42 C28,37.6 31.6,34 36,34 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="28"
+                android:startY="34"
+                android:endX="80"
+                android:endY="74"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#77FFFFFF" />
+                <item android:offset="0.45" android:color="#33BFE7FF" />
+                <item android:offset="1.0" android:color="#221E293B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Glass border highlight -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M36,34 L72,34 C76.4,34 80,37.6 80,42 L80,66 C80,70.4 76.4,74 72,74 L36,74 C31.6,74 28,70.4 28,66 L28,42 C28,37.6 31.6,34 36,34 Z"
+        android:strokeWidth="2.0"
+        android:strokeColor="#CCFFFFFF" />
+    <!-- Top glass reflection sheen -->
+    <path
+        android:pathData="M36,36 L72,36 C75,36 77.5,38 78,41 L29.5,51 L29.5,42 C29.5,38.7 32.5,36 36,36 Z"
+        android:fillColor="#38FFFFFF" />
+    <!-- Inner widget blocks (stylized clock + metrics) -->
+    <path
+        android:fillColor="#EEFFFFFF"
+        android:pathData="M38,44 L50,44 C51.6,44 53,45.3 53,47 L53,59 C53,60.6 51.6,62 50,62 L38,62 C36.3,62 35,60.6 35,59 L35,47 C35,45.3 36.3,44 38,44 Z" />
+    <path
+        android:fillColor="#CC7DD3FC"
+        android:pathData="M59,45 L71,45 C72.1,45 73,45.9 73,47 L73,49 C73,50.1 72.1,51 71,51 L59,51 C57.9,51 57,50.1 57,49 L57,47 C57,45.9 57.9,45 59,45 Z" />
+    <path
+        android:fillColor="#99A5B4FC"
+        android:pathData="M59,55 L68,55 C69.1,55 70,55.9 70,57 L70,59 C70,60.1 69.1,61 68,61 L59,61 C57.9,61 57,60.1 57,59 L57,57 C57,55.9 57.9,55 59,55 Z" />
+</vector>

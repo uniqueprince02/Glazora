@@ -1,0 +1,130 @@
+<resources>
+    <string name="app_name">Glazora</string>
+    <string name="tagline">Your screen, in glass</string>
+    <string name="developer_name">Prince Developz</string>
+    <string name="developer_url">https://uniqueprince02.github.io</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Widgets</string>
+    <string name="nav_my_widgets">My Widgets</string>
+    <string name="nav_rewards">Rewards</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home Gallery -->
+    <string name="search_widgets_placeholder">Search liquid glass widgets…</string>
+    <string name="cat_all">All</string>
+    <string name="cat_clocks">Clocks</string>
+    <string name="cat_tools">Tools</string>
+    <string name="cat_media">Media</string>
+    <string name="cat_system">System</string>
+    <string name="cat_photos">Photos</string>
+    <string name="cat_favorites">Favorites</string>
+    <string name="section_featured">Featured Glass</string>
+    <string name="section_newly_added">Newly Added</string>
+    <string name="newly_added_subtitle">App Dock, Notes, Day Counter, Calc, Contacts &amp; Battery</string>
+    <string name="section_categories">Categories</string>
+    <string name="section_search_results">Search Results</string>
+    <string name="section_all_designs">Widget Designs</string>
+    <string name="badge_free">FREE</string>
+    <string name="badge_pro">PRO</string>
+    <string name="badge_new">NEW</string>
+    <string name="badge_unlocked">OPEN</string>
+    <string name="empty_search_title">No matching glass widgets</string>
+    <string name="empty_search_desc">Try a different keyword or switch back to All categories.</string>
+    <string name="clear_search">Clear Search</string>
+    <string name="empty_favorites_title">No favorites yet</string>
+    <string name="empty_favorites_desc">Tap the heart icon on any widget design to save it here for quick access.</string>
+    <string name="browse_gallery">Browse Gallery</string>
+
+    <!-- Preview Sheet -->
+    <string name="preview_phase2_notice">Customise glass colour, transparency, glow, font, and size before pinning to your home screen.</string>
+    <string name="preview_size_label">Preview Size Preset</string>
+    <string name="favorite_add">Add to favorites</string>
+    <string name="favorite_remove">Remove from favorites</string>
+
+    <!-- My Widgets -->
+    <string name="my_widgets_title">My Widgets</string>
+    <string name="my_widgets_subtitle">Your saved glass designs and pinned widgets</string>
+    <string name="pinned_section_title">Home Screen Widgets</string>
+    <string name="pinned_empty_title">No widgets saved yet</string>
+    <string name="pinned_empty_desc">Customise any widget design and save or pin it directly to your home screen.</string>
+    <string name="saved_favorites_title">Saved Favorites</string>
+
+    <!-- Rewards -->
+    <string name="rewards_title">Pro Days Bank</string>
+    <string name="rewards_subtitle">Watch rewarded ads to bank Pro days — never resets</string>
+    <string name="rewards_phase3_banner">Each rewarded ad stores +1 Pro Day that you can spend anytime to unlock Pro widgets or All-Pro passes.</string>
+    <string name="day_1_title">Day 1</string>
+    <string name="day_1_reward">1 premium design for 24 hours</string>
+    <string name="day_3_title">Day 3</string>
+    <string name="day_3_reward">All premium colours for 3 days</string>
+    <string name="day_7_title">Day 7</string>
+    <string name="day_7_reward">All premium widgets for 7 days</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Personalise Glazora and inspect device capabilities</string>
+    <string name="settings_theme_title">Glass Theme</string>
+    <string name="settings_theme_midnight">Midnight Obsidian</string>
+    <string name="settings_theme_aurora">Aurora Glass</string>
+    <string name="settings_theme_cobalt">Deep Cobalt</string>
+    <string name="settings_launch_title">Launch Experience</string>
+    <string name="settings_replay_splash">Replay Launch Splash</string>
+    <string name="settings_replay_splash_desc">Preview the Prince Developz intro and Glazora reveal</string>
+    <string name="settings_permissions_title">Device Status &amp; Permissions</string>
+    <string name="settings_flash_label">Camera Torch Hardware</string>
+    <string name="settings_notification_access">Notification Access (Music Widget)</string>
+    <string name="settings_usage_access">Usage Access (Data Usage Widget)</string>
+    <string name="settings_about_title">About &amp; Legal</string>
+    <string name="settings_developer_page">Developer Page</string>
+    <string name="settings_privacy_policy">Privacy Policy</string>
+    <string name="settings_premium_title">Glazora Premium</string>
+    <string name="settings_premium_desc">Unlock any Pro widget with stored Pro days from the Rewards tab. Placed widgets always keep working when an unlock expires.</string>
+    <string name="privacy_policy_body">Glazora stores your favourite widgets, custom configurations, tap actions, theme choices, and stored Pro days locally on your device using Jetpack DataStore.\n\nNo personal data is uploaded by Glazora. Optional Photo Frames and Favourite Contacts use Android system pickers with zero broad storage, contacts, or calling permissions. Test ads are served through Google AdMob with UMP consent support.</string>
+
+    <!-- Splash -->
+    <string name="skip_splash">Skip</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_widget_preview">Widget preview</string>
+    <string name="cd_open_external">Open in browser</string>
+    <string name="cd_premium_badge">Premium design</string>
+    <string name="cd_free_badge">Free design</string>
+
+    <!-- Phase 2: Widgets & Editor -->
+    <string name="action_customise">Customise</string>
+    <string name="action_save_widget">Save Design</string>
+    <string name="action_add_home">Add to Home</string>
+    <string name="editor_title">Customise Glass</string>
+    <string name="editor_saved_toast">Saved to My Widgets</string>
+    <string name="editor_pin_sent_toast">Confirm on your home screen to place the widget</string>
+    <string name="editor_manual_title">Add Manually</string>
+    <string name="editor_manual_body">Your launcher does not support automatic pinning.\n\n1. Long-press an empty space on your home screen.\n2. Tap Widgets.\n3. Find Glazora and drag it onto your screen.</string>
+    <string name="editor_pick_photo">Choose Photo</string>
+    <string name="editor_photo_selected">Photo attached</string>
+    <string name="tool_torch">Torch</string>
+    <string name="tool_wifi">Wi-Fi</string>
+    <string name="tool_bt">Bluetooth</string>
+    <string name="tool_data">Mobile Data</string>
+    <string name="tool_airplane">Aeroplane</string>
+    <string name="action_search_web">Search web</string>
+    <string name="action_search_voice">Voice search</string>
+    <string name="widget_search_label">Search web…</string>
+    <string name="widget_music_idle">No active player</string>
+    <string name="widget_music_tap_hint">Start music or grant access</string>
+    <string name="music_prev">Previous track</string>
+    <string name="music_play_pause">Play or pause</string>
+    <string name="music_next">Next track</string>
+    <string name="perm_dialog_grant">Open Settings</string>
+    <string name="perm_dialog_skip">Add Anyway</string>
+
+    <!-- Phase 2: Tap Actions -->
+    <string name="settings_tap_actions_title">Widget Tap Actions</string>
+    <string name="settings_tap_actions_subtitle">Choose which app opens when tapping widgets</string>
+    <string name="tap_action_missing_fallback">App removed · Using %1$s</string>
+    <string name="tap_picker_subtitle">Falls back to system default if uninstalled</string>
+    <string name="tap_picker_search_hint">Search installed apps…</string>
+    <string name="tap_picker_default_note">Recommended system default</string>
+    <string name="tap_picker_empty">No matching launcher apps found</string>
+    <string name="action_edit_note">Edit note or checklist</string>
+</resources>
